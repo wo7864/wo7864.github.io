@@ -21,7 +21,7 @@
   <li>의견이 많아지면 일부가 판정에서 빠지는 문제를 선별, 요약, 판정 에이전트로 나눠 해결 (Versus)</li>
   <li>양측 반박 뒤 최종 판결하는 2단계 판정 도입 (Versus)</li>
   <li>쇼핑 앱 화면을 하나씩 넘기던 추천 흐름을 전용 도구 하나로 합쳐 입력 토큰 69% 절감 (Peter)</li>
-  <li>메모리 하이브리드 검색(BM25와 벡터)으로 가상 메모리 평가에서 정답률을 유지하며 입력 토큰 34% 절감 (Peter)</li>
+  <li>메모리 하이브리드 검색(BM25와 벡터)으로 질문 30개 평가에서 정답률을 유지하며 입력 토큰 34% 절감, Langfuse로 검색 단계까지 추적 (Peter)</li>
 </ul></div>
 <div class="block"><h3>에이전트 평가와 개발 생산성</h3><ul>
   <li>코딩 에이전트 평가용 과제 50개를 만들어 5회씩 반복 측정 (CRM)</li>
@@ -50,7 +50,7 @@
   <li>그림체 변환 모델의 추가 학습 데이터를 달라진 프레임만 골라 만들어 <strong>약 1/60 데이터로 같은 품질</strong> 유지</li>
 </ul></div>
 </section><section><h2>Side Projects</h2>
-<div class="row"><div class="side"><h3>Peter, 개인 AI 비서</h3><p class="dates">2026.11 ~ 현재 · 1인 개발 · Rust(Axum), React, Tauri, SQLite, MCP, Langfuse</p></div><div class="main"><ul><li>메일, 일정, 휴대폰과 PC 앱 조작, 코딩을 채팅으로 맡기는 개인 AI 비서</li><li>에이전트 루프는 코딩 에이전트에 맡기고 Peter는 세션, 도구, UI를 맡는 구조로 설계. 역할마다 모델을 고르는 라우터 구현. 무응답과 한도 초과 시 다른 모델로 넘김</li><li>A2UI로 답변에 양식, 카드, 차트를 그려 선택과 입력을 글 대신 화면에서 받도록 개선</li><li>쇼핑 앱 화면을 하나씩 넘기던 추천 흐름을 전용 도구 하나로 합쳐 입력 토큰 69% 절감</li><li>메모리를 BM25와 벡터 하이브리드 검색으로 필요한 부분만 넣어 가상 메모리 평가에서 정답률을 유지하며 입력 토큰 34% 절감. Langfuse로 검색 단계까지 추적</li><li>턴 시간과 토큰을 계측해 중복 관찰을 줄이고 턴 시간 16~17% 단축</li></ul></div></div>
+<div class="row"><div class="side"><h3>Peter, 개인 AI 비서</h3><p class="dates">2026.11 ~ 현재 · 1인 개발 · Rust(Axum), React, Tauri, SQLite, MCP, Langfuse</p></div><div class="main"><ul><li>메일, 일정, 휴대폰과 PC 앱 조작, 코딩을 채팅으로 맡기는 개인 AI 비서</li><li>에이전트 루프는 코딩 에이전트에 맡기고 Peter는 세션, 도구, UI를 맡는 구조로 설계. 역할마다 모델을 고르는 라우터 구현. 무응답과 한도 초과 시 다른 모델로 넘김</li><li>A2UI로 답변에 양식, 카드, 차트를 그려 선택과 입력을 글 대신 화면에서 받도록 개선</li><li>쇼핑 앱 화면을 하나씩 넘기던 추천 흐름을 전용 도구 하나로 합쳐 입력 토큰 69% 절감</li><li>메모리를 BM25와 벡터 하이브리드 검색으로 필요한 부분만 넣어 합성 메모리 162청크와 질문 30개로 평가해 정답률 30/30을 유지하며 입력 토큰 34% 절감. Langfuse로 검색 단계까지 추적</li><li>턴 시간과 토큰을 계측해 중복 관찰을 줄이고 턴 시간 16~17% 단축</li></ul></div></div>
 <div class="row"><div class="side"><h3>AI 스프라이트 생성 프로토타입</h3><p class="dates">2026.08 ~ 2026.10 · 1인 개발 · 중단</p></div><div class="main"><ul><li>gpt-image-2를 MCP 도구로 감싸 Codex 에이전트가 게임 캐릭터 프레임을 생성</li><li>검수 체크리스트에 실패하면 반려 사유를 붙여 최대 3회 재생성. 경쟁력 부족으로 중단</li></ul></div></div>
 </section><section><h2>Skill</h2>
 <div class="row compact"><div class="side"><h3>LLM</h3></div><div class="main"><p>OpenAI API, Claude API, Tool calling, MCP, RAG(BM25, 벡터 검색), Langfuse, Claude Code, Codex</p></div></div>
