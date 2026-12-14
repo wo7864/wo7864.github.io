@@ -1,68 +1,393 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>조영재 | AI Application Backend Engineer</title>
-<meta name="description" content="AI 애플리케이션 백엔드 개발자 조영재의 이력서">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조영재 | AI Engineer</title>
+<meta name="description" content="AI Engineer 조영재의 이력서">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css"></head><body>
-<header class="hero"><div class="wrap">
-<img class="avatar" src="profile.jpg" alt="조영재 프로필 사진">
-<h1>조영재</h1><p class="role">AI Application Backend Engineer</p>
-<p class="links"><a href="mailto:wo78644@gmail.com">wo78644@gmail.com</a><span>|</span><a href="https://github.com/wo7864" target="_blank">github.com/wo7864</a></p>
-</div></header><main class="wrap">
-<section><h2>About Me</h2><div class="about">생성형 비전 AI 연구로 시작해 프론트엔드와 백엔드를 오가며 5년간 서비스를 만들어 온 개발자로, <strong>하루 1만 5천 건 DM을 발송하는 Instagram 자동화 SaaS</strong>, <strong>실결제 카카오 CRM</strong>, <strong>3일간 약 1,000명이 이용한 가상인간 전시 키오스크</strong> 등을 개발했습니다.<br>
-최근 1년은 백엔드를 맡아 LLM 에이전트 기능을 직접 출시했고 과제 250회 평가로 코딩 에이전트 작업 성공률을 48%에서 81%로 올렸습니다. 이제 AI 애플리케이션 개발로 직무를 옮기려 합니다.</div></section>
-<section><h2>Experience <small>총 5년 1개월</small></h2>
-<div class="row"><div class="side"><h3>알로카도스</h3><p class="title">풀스택 개발</p><p class="dates">2024.08 ~ 2026.08 (2년)</p></div><div class="main"><p class="quote">전사 22명. 프로덕트 4개의 백엔드와 프론트엔드 개발</p><ul><li>Socian(Instagram DM 자동화 SaaS) 발송 서버와 AI 기능 담당, 4인 팀. 하루 약 1만 5천 건 발송</li><li>Socian CRM(카카오 채널 CRM) 백엔드 단독 개발, TossPayments 포인트 결제 실운영</li><li>Versus(찬반 논쟁에 대한 AI 판사) AI Core 담당, LLM Workflow 설계 및 구현</li><li>NEPTO(Web3 Community App) 앱 개발 및 앱 성능 최적화 담당</li></ul></div></div>
-<div class="row"><div class="side"><h3>디오비 스튜디오</h3><p class="title">AI 연구와 제품 개발 리드</p><p class="dates">2021.07 ~ 2023.06<br>2024.02 ~ 2024.08</p></div><div class="main"><p class="quote">전사 50명, 가상인간 '루이'를 만든 AI 버추얼 휴먼 기업. 리드 제안으로 재입사해 6명 팀 리드</p><ul><li>StyleGAN 기반 가상인간 얼굴 생성 모델 연구, 논문 2편 게재</li><li>실시간 애니메이션 영상 변환을 초당 10프레임에서 60프레임으로 높임</li><li>Flutter 영상 변환 앱 iOS와 Android 출시, 코엑스 전시 키오스크 3일간 약 1,000명 이용</li></ul></div></div>
-<div class="row"><div class="side"><h3>온코소프트</h3><p class="title">프론트엔드 개발</p><p class="dates">2023.06 ~ 2024.02 (8개월)</p></div><div class="main"><p class="quote">전사 20명, 방사선 암 치료용 AI 소프트웨어 스타트업</p><ul><li>임상 의사결정 지원 시스템(CDSS)의 3D 의료 영상 뷰어와 진료 타임라인 성능 개선</li><li>암환우 커뮤니티 타임라인의 VTK 3D 뷰어 메모리 최적화, Cypress E2E 테스트 도입</li></ul></div></div>
-</section><section><h2>역량</h2>
-<div class="block"><h3>LLM 애플리케이션 설계</h3><ul>
-  <li>지난 게시물의 문체로 캡션을 써 주는 에이전트를 4단계 호출로 만들어 출시. 첫 달 사용자 <strong>65%가 3번 이상 재사용</strong> (Socian)</li>
-  <li>의견이 많아지면 일부가 판정에서 빠지는 문제를 선별, 요약, 판정 에이전트로 나눠 해결 (Versus)</li>
-  <li>GPT, Claude, Gemini 모델의 판정 결과를 정성 평가해 Claude Sonnet 채택 (Versus)</li>
-  <li>쇼핑 앱 화면을 하나씩 넘기던 추천 흐름을 전용 도구 하나로 합쳐 입력 토큰 69% 절감 (Peter)</li>
-  <li>메모리 하이브리드 검색(BM25와 벡터)으로 질문 30개 평가에서 정답률을 유지하며 입력 토큰 34% 절감, Langfuse로 검색 단계까지 추적 (Peter)</li>
-</ul></div>
-<div class="block"><h3>에이전트 평가와 개발 생산성</h3><ul>
-  <li>코딩 에이전트 평가용 과제 50개를 만들어 5회씩 반복 측정 (CRM)</li>
-  <li>코드 구조, 가이드 문서, E2E 검증 CLI를 보강해 <strong>작업 성공률을 48%에서 81%로</strong> 올림</li>
-  <li>AGENTS.md와 스킬로 팀 하네스를 만들어 작업 시간 25%, 도구 호출 약 50% 감소</li>
-  <li>턴 시간과 토큰을 계측해 중복 관찰을 줄이고 턴 시간 16~17% 단축 (Peter)</li>
-  <li>LLM 호출과 메모리 검색 단계를 Langfuse로 추적 (Peter)</li>
-</ul></div>
-<div class="block"><h3>백엔드 구조와 성능</h3><ul>
-  <li>컬렉션을 발송 요청, 통계, 운영 로그로 나누고 인덱스를 재설계해 최대 1.1초 걸리던 <strong>통계 쿼리를 0.01초 이하로</strong> 줄임</li>
-  <li>전처리, 발송, 후처리를 분리하고 SQS FIFO로 계정별 발송 순서 보장</li>
-  <li>쓰기가 많은 DM 컬렉션은 Dual Write로 무중단 이관</li>
-</ul></div>
-<div class="block"><h3>결제와 발송 정합성</h3><ul>
-  <li>포인트 홀드, 확정 차감, <strong>멱등 키</strong>를 트랜잭션으로 묶어 결제와 비용 차감 불일치 방지 (CRM)</li>
-  <li>재시도 전 Webhook 수신 기록을 대조해 중복 발송 방지</li>
-  <li>링크 클릭 통계에서 Meta 봇 접속(전체의 55.8%)을 걸러 냄</li>
-</ul></div>
-<div class="block"><h3>프론트엔드 성능</h3><ul>
-  <li>NEPTO 채팅 상태 관리를 스토어 중심으로 나눠 <strong>채팅 지연 0.40초에서 0.03초</strong>로 줄임</li>
-  <li>3D 의료 영상을 수 MB 이하로 줄여 뷰어 로딩 단축 (온코소프트)</li>
-</ul></div>
-<div class="block"><h3>AI 모델 서빙과 GPU 인프라</h3><ul>
-  <li>FastAPI API 서버와 RTX 3090 추론 서버를 SQS 큐로 분리하고 결과 영상은 S3와 CloudFront로 제공</li>
-  <li>학습용 H100과 추론용 RTX 3090을 운영하고 GPU 배정을 권한 부여와 회수 시스템으로 관리</li>
-  <li>그림체 변환 모델의 추가 학습 데이터를 달라진 프레임만 골라 만들어 <strong>약 1/60 데이터로 같은 품질</strong> 유지</li>
-</ul></div>
-</section><section><h2>Side Projects</h2>
-<div class="row"><div class="side"><h3>Peter, 개인 AI 비서</h3><p class="dates">2026.11 ~ 현재 · 1인 개발 · Rust(Axum), React, Tauri, SQLite, MCP, Langfuse</p></div><div class="main"><ul><li>메일, 일정, 휴대폰과 PC 앱 조작, 코딩을 채팅으로 맡기는 개인 AI 비서</li><li>에이전트 루프는 코딩 에이전트에 맡기고 Peter는 세션, 도구, UI를 맡는 구조로 설계. 역할마다 모델을 고르는 라우터 구현. 무응답과 한도 초과 시 다른 모델로 넘김</li><li>A2UI로 답변에 양식, 카드, 차트를 그려 선택과 입력을 글 대신 화면에서 받도록 개선</li><li>쇼핑 앱 화면을 하나씩 넘기던 추천 흐름을 전용 도구 하나로 합쳐 입력 토큰 69% 절감</li><li>메모리를 BM25와 벡터 하이브리드 검색으로 필요한 부분만 넣어 질문 30개로 평가해 정답률 30/30을 유지하며 입력 토큰 34% 절감. Langfuse로 검색 단계까지 추적</li><li>턴 시간과 토큰을 계측해 중복 관찰을 줄이고 턴 시간 16~17% 단축</li></ul></div></div>
-<div class="row"><div class="side"><h3>AI 스프라이트 생성 프로토타입</h3><p class="dates">2026.08 ~ 2026.10 · 1인 개발 · 중단</p></div><div class="main"><ul><li>gpt-image-2를 MCP 도구로 감싸 Codex 에이전트가 게임 캐릭터 프레임을 생성</li><li>검수 체크리스트에 실패하면 반려 사유를 붙여 최대 3회 재생성. 경쟁력 부족으로 중단</li></ul></div></div>
-</section><section><h2>Skill</h2>
-<div class="row compact"><div class="side"><h3>LLM</h3></div><div class="main"><p>OpenAI API, Claude API, Tool calling, MCP, RAG(BM25, 벡터 검색), Langfuse, Claude Code, Codex</p></div></div>
-<div class="row compact"><div class="side"><h3>Backend</h3></div><div class="main"><p>Python, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, AWS SQS, Rust(axum)</p></div></div>
-<div class="row compact"><div class="side"><h3>Infra</h3></div><div class="main"><p>Docker, Kubernetes, GitHub Actions, GPU 서버(Cloud H100, On-premise RTX 3090)</p></div></div>
-<div class="row compact"><div class="side"><h3>Frontend</h3></div><div class="main"><p>TypeScript, React, React Native, Flutter</p></div></div>
-</section><section><h2>Publications</h2>
-<div class="block"><p class="ptitle"><a href="https://doi.org/10.1371/journal.pone.0295316" target="_blank">A Semantic Segment Encoder (SSE): Improving human face inversion quality through minimized learning space</a></p><p class="dates">PLOS ONE 18(12), 2023 · 제2저자</p><p>얼굴 부위별 인코더 5개로 눈, 치아 같은 좁은 영역의 복원 품질 향상. 기존 대비 SSIM 0.47에서 0.54, ID 유사도 0.81에서 0.93</p></div>
-<div class="block"><p class="ptitle"><a href="https://doi.org/10.1109/MITP.2023.3338026" target="_blank">StyleGAN-Based Advanced Semantic Segment Encoder for Generative AI</a></p><p class="dates">IEEE IT Professional 26(2), 2024 · 제2저자</p><p>얼굴 각도 분석을 더해 60도 넘게 돌아간 비정면 얼굴까지 복원 대상 확장</p></div>
-</section><section><h2>Education &amp; 기타</h2>
-<div class="row compact"><div class="side"><h3>부경대학교</h3></div><div class="main"><p>컴퓨터공학과 학사<span class="dates inline">2015.03 ~ 2022.02</span></p></div></div>
-<div class="row compact"><div class="side"><h3>소프트웨어 마에스트로</h3></div><div class="main"><p>10기 수료<span class="dates inline">2019</span></p></div></div>
-<div class="row compact"><div class="side"><h3>학생 창업유망팀 300</h3></div><div class="main"><p>선정<span class="dates inline">2020</span></p></div></div>
-<div class="row compact"><div class="side"><h3>병역</h3></div><div class="main"><p>군필<span class="dates inline"></span></p></div></div>
-</section></main><footer class="wrap">© 조영재</footer></body></html>
+<style>
+@page { size: A4; margin: 14mm 17mm; }
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.45;
+  color: #1a1a1a;
+  margin: 0;
+}
+h1 { font-size: 16pt; margin: 0 0 2pt; }
+h2 {
+  font-size: 13pt;
+  margin: 11pt 0 4pt;
+  padding-bottom: 2pt;
+  border-bottom: 1px solid #ccc;
+}
+h3 { font-size: 10.5pt; margin: 9pt 0 2pt; }
+p { margin: 2pt 0; }
+ul { margin: 2pt 0; padding-left: 15pt; }
+li { margin: 3pt 0; }
+li > p { margin: 0; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0; }
+th, td { border: 1px solid #ddd; padding: 3pt 6pt; text-align: left; vertical-align: top; }
+th { background: #f4f4f4; }
+td:first-child { white-space: nowrap; width: 1%; }
+a { color: #1a56b0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h3, li { break-inside: avoid; page-break-inside: avoid; }
+h2, h3 { break-after: avoid; page-break-after: avoid; }
+.meta { color: #555; }
+.contact { margin-bottom: 5pt; color: #333; }
+.contact a { color: #1a56b0; }
+code {
+  font-family: inherit;
+  font-size: 8.5pt;
+  background: #eef2f7;
+  color: #2b3a4f;
+  border-radius: 3pt;
+  padding: 0.5pt 5pt;
+  margin-right: 2pt;
+  white-space: nowrap;
+}
+.chips { margin: 3pt 0 4pt; }
+.project { margin-top: 2pt; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14pt;
+  margin-bottom: 8pt;
+}
+.photo {
+  width: 24mm;
+  height: 31mm;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+}
+.header-info { flex: 1; min-width: 0; }
+.header-info h1 { font-size: 16pt; margin: 0 0 5pt; line-height: 1.2; }
+.header-info .role { font-weight: 500; color: #374151; font-size: 12.5pt; margin-left: 4pt; }
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5pt;
+}
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 5pt;
+  margin: 0;
+  font-size: 9pt;
+  line-height: 1.25;
+  color: #333;
+}
+.contact-list svg {
+  width: 10pt;
+  height: 10pt;
+  flex-shrink: 0;
+  color: #4b5563;
+  display: block;
+  transform: translateY(0.8pt);
+}
+.contact-list a {
+  color: #1a56b0;
+  line-height: 1.25;
+}
+h3 { display:flex; justify-content:space-between; align-items:baseline; font-size:11pt; margin:11pt 0 1pt; }
+h4 { display:flex; justify-content:space-between; align-items:baseline; font-size:9.8pt; margin:7pt 0 1pt; color:#1f2937; }
+.date { font-weight:400; font-size:8.8pt; color:#555; white-space:nowrap; margin-left:8pt; }
+h2 .total { font-size:9.5pt; font-weight:400; color:#555; margin-left:6pt; }
+.desc { color:#444; margin:1pt 0 2pt; }
+.proj { margin-left:2pt; }
+.proj ul { margin-top:1pt; }
+h4 { break-after: avoid; page-break-after: avoid; }
+td:first-child { font-weight:600; background:#f7f7f7; }
+.lbl { font-weight:700; color:#374151; margin:3pt 0 0; }
+span.lbl { margin-right:4pt; }
+.pa { margin:3pt 0 5pt 2pt; }
+.pa p { margin:1pt 0; }
+.k { display:inline-block; min-width:24pt; font-weight:700; color:#1a56b0; font-size:8.8pt; }
+ul.career li { margin:3pt 0; }
+h1.doc { font-size:15pt; border-bottom:2px solid #333; padding-bottom:3pt; margin-bottom:6pt; }
+.lead { margin:2pt 0 4pt; font-size:9.8pt; }
+ul.key li { margin:3pt 0; }
+ul.career { padding-left:13pt; }
+ul.career li { margin:4pt 0; }
+.row { display:flex; justify-content:space-between; align-items:baseline; }
+ul.career .desc { display:block; }
+ul.stack { list-style:none; padding-left:0; }
+ul.stack li strong { display:inline-block; min-width:52pt; }
+.pt { font-weight:700; margin:4pt 0 1pt !important; }
+.pa { border-left:2px solid #c7d4e8; padding-left:6pt; margin:4pt 0 5pt 2pt; }
+ul.career ul.sub { padding-left:13pt; margin:0 0 2pt; }
+ul.career ul.sub li { margin:0.5pt 0; }
+ul.career > li { margin:3pt 0; }
+.lead { font-size:9.5pt; margin:2pt 0 3pt; }
+.papers > li { margin:5pt 0; }
+.papers ul { margin-top:1pt; }
+h2 { margin:18pt 0 6pt !important; }
+h3 { margin:18pt 0 3pt !important; padding-bottom:2pt; border-bottom:1px solid #e5e7eb; }
+h1.doc + h3 { margin-top:8pt !important; }
+h4 { color:#1a56b0 !important; margin:11pt 0 2pt !important; }
+.proj { margin-bottom:4pt; }
+.lead + h2 { margin-top:14pt !important; }
+ul.tb li { margin:4pt 0; }
+ul.tb .t { font-weight:700; color:#1f2937; }
+h3 + p.desc { break-after: avoid; page-break-after: avoid; }
+.proj > p.desc, .proj > p.chips { break-after: avoid; }
+ul.career > li.co { list-style:none; margin-left:-13pt; }
+.co-name { font-size:10.5pt; font-weight:700; }
+.co-role { display:block; font-weight:600; color:#1a56b0; margin:1pt 0 2pt; }
+ul.career > li.co + li.co { margin-top:7pt; }
+
+@media screen {
+  html { background:#f5f6f8; }
+  body { max-width:820px; margin:40px auto; padding:44px 52px; background:#fff; box-shadow:0 1px 8px rgba(0,0,0,.06); border-radius:8px; zoom:1.3; }
+  h1.doc { margin-top:28pt !important; }
+}
+@media screen and (max-width:760px) {
+  body { zoom:1.15; margin:0; padding:20px 16px; border-radius:0; box-shadow:none; }
+  .row, h3, h4 { flex-wrap:wrap; }
+  .date { margin-left:0; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <img src="profile.jpg" alt="조영재 프로필 사진" class="photo">
+  <div class="header-info">
+    <h1>조영재 <span class="role">| AI Engineer</span></h1>
+    <ul class="contact-list">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        <a href="mailto:wo78644@gmail.com">wo78644@gmail.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <a href="https://github.com/wo7864">github.com/wo7864</a>
+      </li>
+    </ul>
+  </div>
+</div>
+<p class="lead">팀의 목표와 과제 해결을 위해 <strong>기술과 분야를 가리지 않고</strong> 5년간 다양한 영역에서 일해 왔습니다.<br>스타트업에서 팀이 필요로 하는 기술을 채우기 위해 Generative Vision AI 연구로 시작해 FrontEnd, Fullstack, BackEnd 포지션까지 자처하며 경력을 쌓았고, 어느 자리에서든 <strong>원인을 찾아 해결할 때까지 파고드는 끈기</strong>로 결과를 냈습니다.<br>빠르게 변화하는 AI 기술을 직접 써 보며 일하는 방식에 녹이고, 그 경험을 팀과 나누며 함께 성장하고 싶습니다.</p>
+
+<h2>경력사항 <span class="total">총 5년 1개월</span></h2>
+<ul class="career">
+  <li class="co"><span class="row"><span class="co-name">알로카도스</span><span class="date">2024.08 ~ 2026.08 (2년)</span></span>
+    <span class="co-role">FullStack Engineer</span>
+    <ul class="sub">
+      <li>소규모 팀에서 개발뿐 아니라 고객 관점의 의견으로 기획과 마케팅 업무에 기여</li>
+      <li>DDD와 헥사고날 아키텍처 기반 백엔드 리팩토링, MongoDB 인덱스와 컬렉션 구조 최적화</li>
+      <li>구독 및 포인트 결제 시스템 설계</li>
+      <li>Instagram 게시물 내용 작성 에이전트 설계 및 구현</li>
+      <li>찬반 토론 판결 LLM 워크플로 설계 및 구현</li>
+      <li>React Native 앱 내부 성능 최적화와 상태 관리 추상화 리팩토링</li>
+    </ul></li>
+  <li class="co"><span class="row"><span class="co-name">디오비 스튜디오</span><span class="date">2024.02 ~ 2024.08 (6개월)</span></span>
+    <span class="co-role">Lead, Product Engineer</span>
+    <ul class="sub">
+      <li>리드 제안으로 재입사해 6인 팀을 맡아 Jira로 팀원 일정 관리</li>
+      <li>AI 스타일 변환 앱의 기획부터 Flutter 앱, FastAPI 서버, AI 추론 서버까지 개발 및 출시</li>
+      <li>API 서버와 GPU 추론 서버를 메시지 큐로 분리한 비동기 서빙 구조 설계</li>
+      <li>실시간 영상 변환 추론 속도 개선과 추가 학습 데이터 생성 자동화</li>
+      <li>실시간 추론 전시 키오스크 개발 및 현장 설치 운영</li>
+      <li>변환 건수와 영상 길이에 따른 사용량 기반 포인트 결제 설계</li>
+    </ul></li>
+  <li class="co"><span class="row"><span class="co-name">온코소프트</span><span class="date">2023.06 ~ 2024.02 (8개월)</span></span>
+    <span class="co-role">FullStack Engineer</span>
+    <ul class="sub">
+      <li>의료진용 임상 의사결정 지원 시스템의 UI/UX 설계와 React 프론트엔드 개발</li>
+      <li>의료 도구에서 자주 쓰는 차트 패턴을 정리한 Chart.js 기반 공통 차트 모듈 개발</li>
+      <li>VTK 기반 3D 의료 영상 뷰어의 로딩 속도와 메모리 최적화</li>
+      <li>Next.js와 FastAPI로 환자 커뮤니티 웹 풀스택 개발, 추천 피드 점수식 설계</li>
+    </ul></li>
+  <li class="co"><span class="row"><span class="co-name">디오비 스튜디오</span><span class="date">2021.07 ~ 2023.06 (2년)</span></span>
+    <span class="co-role">AI Researcher</span>
+    <ul class="sub">
+      <li>StyleGAN 기반 얼굴 생성과 복원(GAN inversion) 연구, 논문 2편 게재 및 특허 등록</li>
+      <li>연구 모델을 적용한 얼굴 편집 웹 서비스 설계 및 개발</li>
+      <li>가상얼굴 제작 및 얼굴 합성 웹 서비스 기획 및 개발</li>
+      <li>여러 명이 함께 쓰는 영상 검수 웹 도구 개발</li>
+      <li>학습용 H100과 추론용 RTX 3090 GPU 서버 운영 및 배정 관리</li>
+    </ul></li>
+</ul>
+
+<h2>기술 스택</h2>
+<ul class="stack">
+  <li><strong>LLM</strong> LangChain, Tool calling, MCP, RAG, A2UI, Langfuse</li>
+  <li><strong>Backend</strong> Python, FastAPI, MySQL, MongoDB, DynamoDB, AWS SQS, Server-Sent Events</li>
+  <li><strong>Infra</strong> Docker, Kubernetes, GitHub Actions</li>
+  <li><strong>기타</strong> PyTorch, StyleGAN, TypeScript, React</li>
+</ul>
+
+<h2>학력 및 기타</h2>
+<ul>
+  <li>부경대학교 컴퓨터공학과 학사 (2015.03 ~ 2022.02)</li>
+  <li><strong>소프트웨어 마에스트로 10기</strong> 수료 (2019)<br>InfoGAN으로 한글 글씨를 생성하는 AI 캘리그라피 서비스 '서로'를 만들고, 캘리그라피 전문가와 실제 고객을 만나며 제품을 다듬었습니다.</li>
+  <li><strong>학생 창업유망팀 300</strong> 선정 (2020)<br>인터랙티브 브랜딩 웹사이트 제작 서비스 'WAFY'로 문제와 고객 정의부터 제품 개발, 모의 IR까지 창업 과정을 경험했습니다.</li>
+</ul>
+
+<h2>논문 및 특허</h2>
+<ul>
+  <li>A Semantic Segment Encoder (SSE), <strong>PLOS ONE</strong> 2023.12, 제2저자</li>
+  <li>StyleGAN-Based Advanced Semantic Segment Encoder for Generative AI, <strong>IEEE IT Professional</strong> 2024, 제2저자</li>
+  <li>이미지 재구성을 위한 인공지능 학습 모델 학습 방법 및 장치, <strong>특허 제10-2592890호</strong> 등록, 제1발명자</li>
+</ul>
+
+<h1 class="doc" style="margin-top:20pt;">경력기술서</h1>
+
+<h3>개인 프로젝트</h3>
+<div class="proj">
+  <h4>Peter<span class="date">2026.11 ~ 현재, 1인 개발</span></h4>
+  <p class="desc">나에게 최적화된 에이전트 경험을 제공하는 AI 비서입니다. Claude Code, Codex, Gemini CLI 위에 메모리, 도구, 모바일 접속을 직접 설계해 일을 맡기고, 생활 전반에 능동적인 도움을 주도록 구성했습니다.</p>
+  <p class="chips"><code>Rust</code> <code>Tauri</code> <code>React</code> <code>MCP</code> <code>A2UI</code> <code>RAG</code> <code>Langfuse</code></p>
+  <ul class="tb">
+    <li><span class="t">앱 조작 에이전트 토큰 최적화</span><br>스마트폰으로 상품을 구매하는 작업에서 화면을 하나씩 조작하는 워크플로우를 최적화하여 입력 토큰 <strong>69%</strong> 절감</li>
+    <li><span class="t">에이전트 관찰 비용 측정과 개선</span><br>턴별 시간과 토큰을 측정해 불필요한 화면 조회 및 재조회를 찾아 최적화. 성공률을 유지하며 턴 시간 <strong>16~17%</strong>, 입력 토큰 약 <strong>14%</strong> 절감</li>
+    <li><span class="t">하이브리드 검색 기반 메모리 RAG 구현</span><br>매 요청마다 메모리 전체를 프롬프트에 넣던 방식을, 키워드 검색(BM25)과 의미 검색(벡터)을 함께 써서 질문과 관련된 메모리만 찾아 넣도록 변경. 30개의 질문 평가에서 동일한 정답률을 유지하며 입력 토큰을 <strong>34%</strong> 절감</li>
+    <li><span class="t">카카오톡 결제 알림 기반 대화형 가계부</span><br>PC 카카오톡의 카드 결제 알림을 화면 포커스를 뺏지 않고 창 캡처와 OCR로 읽어 내역을 자동으로 쌓고, 누적 금액으로 인식 오류를 검산. 대화에 가계부 수정 도구를 부여해 내역과 분류를 말로 고치고 되돌릴 수 있게 하고, 매일 자정 정산 보고서를 푸시로 전달</li>
+    <li><span class="t">PWA와 Tailscale 기반 모바일 원격 접속</span><br>PWA와 Tailscale로 외부에서도 휴대폰으로 PC의 Peter에 안전하게 접속하고, Web Push로 알림을 지원하여 능동적인 비서 역할 수행</li>
+    <li><span class="t">멀티 모델 라우팅</span><br>작업 성격에 따라 Claude, Codex, Gemini 중 알맞은 모델로 나눠 보내고, 사용 한도나 오류가 생기면 다른 모델로 자동 전환해 작업이 끊기지 않도록 구성</li>
+    <li><span class="t">중단된 작업 자동 복구</span><br>서버가 재시작되거나 강제 종료돼도 진행 중이던 작업을 같은 대화에서 자동으로 이어 가도록 하여, 긴 작업이 중간에 유실되지 않도록 구성</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>Sprite Workbench<span class="date">2026.09 ~ 2026.10, 1인 개발</span></h4>
+  <p class="desc">문장 한 줄로 게임 캐릭터와 동작 스프라이트를 만드는 도구입니다. 이미지 생성 모델로 캐릭터를 만들고, 같은 캐릭터를 유지한 채 동작별 프레임을 이어 생성하는 파이프라인을 설계했습니다.</p>
+  <p class="chips"><code>Python</code> <code>gpt-image-2</code> <code>Codex</code></p>
+  <ul class="tb">
+    <li><span class="t">gpt-image-2 기반 스프라이트 생성 파이프라인 구축</span><br>로컬 영상 모델 방식을 먼저 검증한 뒤 gpt-image-2 기반으로 전환하여, 캐릭터와 동작별 스프라이트를 만드는 생성 파이프라인 구축</li>
+    <li><span class="t">기준 이미지 편집 방식으로 일관성 확보</span><br>여러 포즈를 한 번에 생성하면 손과 팔이 깨지는 한계를 확인하고, 첫 생성 이미지를 기준으로 편집해 나가는 방식으로 바꿔 동작마다 캐릭터의 일관성 유지</li>
+  </ul>
+</div>
+
+<h3>알로카도스<span class="date">2024.08 ~ 2026.08</span></h3>
+<p class="desc">전사 22명의 스타트업으로, 프로덕트 4개의 백엔드와 프론트엔드를 개발했습니다.</p>
+<div class="proj">
+  <h4>Socian<span class="date">2025.09 ~ 2026.07, Backend Engineer</span></h4>
+  <p class="desc">Instagram DM 자동화 SaaS 및 공구 인플루언서를 위한 CRM 솔루션입니다. 댓글 키워드에 반응하는 자동 DM과 일괄 발송을 하루 약 1만 5천 건 처리하는 백엔드를 설계하고 운영했습니다.</p>
+  <p class="chips"><code>Python</code> <code>FastAPI</code> <code>MongoDB</code> <code>AWS SQS</code></p>
+  <ul class="tb">
+    <li><span class="t">게시물 작성 에이전틱 워크플로우 설계 및 구현</span><br>Instagram 게시물 내용 작성을 위한 4단계 에이전틱 워크플로우를 설계하고 구현하여, 출시 첫 달 기능 재사용률 <strong>65%</strong> 달성</li>
+    <li><span class="t">DDD와 헥사고날 아키텍처 기반 백엔드 통합</span><br>API, 백그라운드 워커, 큐 워커로 나뉘어 있던 백엔드 프로젝트 3개를 헥사고날 구조의 코드베이스 하나로 통합하고, 3중으로 겹쳐 있던 DB 접근 계층을 Repository 하나로 정리하여 DB 접근 코드 약 <strong>26%</strong> 감소</li>
+    <li><span class="t">DM 데이터 구조 재설계</span><br>컬렉션과 인덱스를 재설계하여 통계 쿼리를 최대 1.1초에서 <strong>0.01초 이하</strong>로 단축하고, 서비스 중단 없이 데이터 이관</li>
+    <li><span class="t">발송 파이프라인 분리</span><br>전처리, 발송, 후처리를 나누고 SQS FIFO를 적용하여 계정별 발송 순서를 보장하고 중복 발송 방지</li>
+    <li><span class="t">정기 구독 및 포인트 결제 시스템 구현</span><br>정기 구독과 포인트 결제를 구현하고, 포인트 차감과 결제를 하나의 트랜잭션으로 묶어 결제 불일치 없이 운영</li>
+    <li><span class="t">코딩 에이전트 하네스 개선</span><br>평가 과제 50개로 반복 측정하며 코드 구조, 가이드 문서, 검증 도구를 보강하여 작업 성공률을 48%에서 <strong>81%</strong>로 향상. 에이전트의 작업 과정을 하나씩 보며 같은 내용을 반복해서 읽는 구간을 찾고, 가이드로 바로 안내하도록 바꿔 반복 조회 제거</li>
+    <li><span class="t">LLM Wiki 도입</span><br>팀의 지식과 결정 사항을 LLM Wiki로 정리하여 팀원과 에이전트가 같은 문서를 기준으로 소통하도록 하여 팀 커뮤니케이션 개선</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>Versus<span class="date">2025.07 ~ 2025.08, AI Engineer (10인 팀)</span></h4>
+  <p class="desc">커뮤니티 찬반 논쟁을 AI가 판결하는 서비스입니다. 양측 댓글을 읽고 사실 조사를 거쳐 근거와 함께 판결을 내리는 LLM 판결 모듈을 설계했습니다.</p>
+  <p class="chips"><code>Python</code> <code>LangChain</code> <code>GPT-4o</code></p>
+  <ul class="tb">
+    <li><span class="t">판결 과정 단계별 에이전트 설계</span><br>한 번의 호출로는 과장된 근거를 그대로 믿거나 도배에 판결이 흔들리는 문제를 확인하고, 의견 필터링, 도배 정제, 사실 조사, 최종 판결 단계를 LangChain 체인으로 나눠 구성하여 납득할 수 있는 판결 도출</li>
+    <li><span class="t">판결 근거 검증 에이전트 추가</span><br>판결 후 근거 항목마다 실제로 기여한 댓글을 찾는 에이전트를 추가하여 작성되지 않은 의견이 근거로 잡히는 문제를 막고, 결론과 근거 댓글을 함께 보여 주어 판결 신뢰도 향상</li>
+    <li><span class="t">판결 공정성 검증</span><br>댓글 수가 많은 쪽이 이기지 않는지 검증하고, 최종 판결 에이전트가 찬성과 반대 의견의 순서를 바꿔 두 번 판결하도록 구성하여 입력 순서에 따른 편향 방지</li>
+    <li><span class="t">판결 일관성 개선</span><br>10개 주제를 주제당 5회씩 반복 판결하는 기준으로, 같은 판결이 나오는 비율을 약 62%에서 <strong>92%</strong>로 향상</li>
+    <li><span class="t">응답 형식 오류 재시도 시스템 구축</span><br>JSON 응답이 깨지면 자동으로 다시 요청하는 재시도 시스템을 만들고, 모델 비교를 거쳐 형식 오류가 가장 적은 GPT로 통일하여 판결이 중간에 멈추지 않도록 구성</li>
+    <li><span class="t">단계별 모델 교체로 비용 절감</span><br>단계별로 모델을 바꿔 가며 품질을 비교하고, GPT-4o-mini로 교체하여 도배 정제 비용 약 <strong>90%</strong>, 토론 전체 비용 20~50% 절감</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>NEPTO<span class="date">2024 ~ 2025, Frontend Engineer</span></h4>
+  <p class="desc">Web3 프로젝트가 커뮤니티 채널을 만들고 토큰 보유자에게 권한을 부여할 수 있는 메신저입니다. 최대 수만 명 규모 채널의 실시간 메시지 전송과 온체인 자산 기반 권한 판정을 함께 처리하도록 설계했습니다.</p>
+  <p class="chips"><code>React Native</code> <code>TypeScript</code> <code>React Query</code> <code>Realm</code> <code>AWS S3</code></p>
+  <ul class="tb">
+    <li><span class="t">채팅 상태 구조 재설계</span><br>Chrome DevTools 프로파일러로 병목을 추적하고, 얽혀 있던 데이터와 렌더링 로직을 스토어 중심으로 분리하여 채널 전환을 1~2초에서 <strong>0.06초</strong>로 단축</li>
+    <li><span class="t">메시지 목록 렌더링 최적화</span><br>커서 기반 페이지네이션과 양방향 무한 스크롤 공통 컴포넌트를 만들어 렌더링 시간을 약 300~400ms에서 <strong>20~40ms</strong>로 단축</li>
+    <li><span class="t">DM 입장 지연 개선</span><br>읽음 커서와 멤버 동기화를 앱 기동과 소켓 수신 시점으로 옮겨 DM 입장 지연을 약 300ms에서 <strong>1ms 미만</strong>으로 단축</li>
+    <li><span class="t">Realm 렌더링 제어 구조 설계</span><br>useRealm이 일부 상황에서 불필요한 렌더링을 강제하던 문제를 상태 관리자로 한 번 더 감싸, 원하는 시점에만 데이터 갱신과 렌더링이 일어나도록 설계</li>
+    <li><span class="t">오프라인 메시지 동기화</span><br>낙관적 전송과 실패 메시지 저장을 구현하여 네트워크가 끊기거나 앱을 재시작해도 메시지가 유실되지 않도록 구성</li>
+    <li><span class="t">커뮤니티 미디어 처리 최적화</span><br>해상도별 표본 측정으로 이미지 리사이징 상한을 정하고 실패 시 원본을 쓰도록 구성하여 이미지 업로드 용량 약 <strong>50%</strong> 절감</li>
+    <li><span class="t">React Query v4에서 v5로 전환</span><br>앱, 웹, 백오피스, 앱뷰 4개 저장소의 전환을 주도하고, 서버 상태를 클라이언트 상태로 중복 관리하던 부분을 걷어내 서버 상태만으로 제어하도록 개선</li>
+    <li><span class="t">요구사항 명세와 경계 조건 정리</span><br>앱이 맡는 도메인이 늘고 분기가 방대해짐에 따라 요구사항 명세와 플로우차트를 직접 작성하여 오프라인 전환, 다중 기기, 그룹 DM 같은 경계 조건을 팀과 정리</li>
+    <li><span class="t">App Center 종료 대응 CodePush 서버 자체 구축</span><br>App Center 종료로 사라질 OTA 업데이트를 사내 CodePush 서버로 복원하고, 저장소를 Azure에서 S3로 바꾸면서 기존 SDK와 CLI의 API 호환성을 <strong>100%</strong> 유지</li>
+  </ul>
+</div>
+
+<h3>디오비 스튜디오<span class="date">2024.02 ~ 2024.08</span></h3>
+<p class="desc">가상인간 '루이'를 만든 AI 버추얼 휴먼 기업(전사 50명)입니다. 리드 제안을 받아 재입사해 6명 팀을 이끌었습니다.</p>
+<div class="proj">
+  <h4>Devut.ai<span class="date">2024.02 ~ 2024.08, Product Engineer</span></h4>
+  <p class="desc">스마트폰의 사진과 동영상을 터치 한 번으로 순정만화, 애니메이션, 3D 같은 화풍으로 바꿔 주는 AI 스타일 변환 앱입니다. 전시용 실시간 변환 키오스크도 함께 만들어 운영했습니다.</p>
+  <p class="chips"><code>Flutter</code> <code>FastAPI</code> <code>PyTorch</code> <code>Stable Diffusion</code> <code>AWS SQS</code> <code>S3</code></p>
+  <ul class="tb">
+    <li><span class="t">앱 개발 및 출시</span><br>Flutter 앱, FastAPI 서버, AI 추론 서버를 구성하여 iOS, Android로 출시하고 2개 스토어 합산 다운로드 <strong>2,000회 이상</strong> 달성</li>
+    <li><span class="t">Video Style Transformer 코어 모듈 개발</span><br>image-to-image 화풍 변환 모델을 감싸, 실시간 변환과 메시지 큐 기반 작업 어디서든 쓸 수 있는 Python 코어 모듈로 구성하여 앱과 키오스크가 같은 모듈을 사용</li>
+    <li><span class="t">화풍별 추가 학습으로 변환 일관성 확보</span><br>범용 데이터셋으로는 일부 화풍에서 프레임마다 결과가 흔들려, 입력 영상 프레임을 Stable Diffusion으로 원하는 화풍으로 바꾼 데이터셋을 만들어 기반 모델에 추가 학습하여 비슷한 장면에서 일관된 변환 모델 확보</li>
+    <li><span class="t">학습 데이터 생성 자동화</span><br>달라진 프레임만 골라 학습 데이터를 만들도록 자동화하여 데이터 양을 약 1/60로 줄이고 같은 품질 유지</li>
+    <li><span class="t">사용량 기반 포인트 결제 설계</span><br>변환 건당 비용과 영상 초당 비용을 책정해 포인트가 차감되는 결제 구조를 설계하여, 변환 길이와 횟수에 맞춰 과금되도록 구성</li>
+    <li><span class="t">비동기 추론 서빙 구조 설계</span><br>API 서버와 RTX 3090 추론 서버를 SQS 큐로 분리하여 무거운 변환 작업을 안정적으로 처리하고, 완료 시 알림 전송</li>
+    <li><span class="t">실시간 변환 병목 해결</span><br>웹캠 프레임을 백엔드로 보내는 구간이 병목임을 찾아, PNG Base64 문자열로 보내던 프레임을 JPEG 바이너리(Blob)로 바꿔 전송하여 실시간 변환을 초당 약 10프레임에서 <strong>60프레임</strong>으로 향상</li>
+    <li><span class="t">전시 키오스크 개발 및 운영</span><br>실시간 변환 키오스크를 만들어 코엑스 전시장에 직접 설치하고, 3일간 약 1,000명 이용</li>
+  </ul>
+</div>
+
+
+<h3>온코소프트<span class="date">2023.06 ~ 2024.02</span></h3>
+<p class="desc">방사선 암 치료용 AI 소프트웨어를 만드는 의료 AI 스타트업(전사 20명)입니다.</p>
+<div class="proj">
+  <h4>임상 의사결정 지원 시스템(CDSS)<span class="date">2023.09 ~ 2024.02, Frontend Engineer</span></h4>
+  <p class="desc">의료진이 환자의 CT, MRI DICOM 영상과 진료 기록을 함께 보는 웹 서비스입니다. 화면 설계부터 React 기반 프론트엔드 개발까지 맡았습니다.</p>
+  <p class="chips"><code>React</code> <code>TypeScript</code> <code>Zustand</code> <code>Chart.js</code> <code>VTK</code></p>
+  <ul class="tb">
+    <li><span class="t">의료 도구 UI/UX 설계</span><br>참고 사례가 적은 의료 웹 도구의 화면을 직접 설계하여, 좁은 화면에서도 많은 정보를 읽기 쉽게 구성</li>
+    <li><span class="t">의료 차트 공통 모듈 개발</span><br>Chart.js를 감싼 공통 모듈을 만들어 팀이 자주 쓰는 의료 차트를 쉽게 쓰고 확장할 수 있도록 구성</li>
+    <li><span class="t">3D 의료 영상 로딩 개선</span><br>CT, MRI DICOM 영상을 수십 MB에서 수 MB 이하로 줄여, 길게는 10초 이상 걸리던 로딩을 <strong>1초 이하</strong>로 단축</li>
+    <li><span class="t">VTK 라이브러리 TypeScript 포팅</span><br>3D 의료 영상 뷰어에 쓰는 VTK 라이브러리를 TypeScript로 포팅하여 팀이 타입 안정성을 갖고 뷰어 기능을 개발하도록 개선</li>
+    <li><span class="t">진료 타임라인 렌더링 최적화</span><br>기록마다 시간축 좌표를 미리 계산하고 화면 이동은 선형 스케일 변환과 CSS transform으로만 처리하여, DOM을 다시 그리지 않고 스크롤과 확대, 축소가 부드럽게 동작하도록 개선</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>암환우 커뮤니티<span class="date">2023.06 ~ 2024.02, FullStack Engineer</span></h4>
+  <p class="desc">암 환자와 보호자가 치료 경험을 나누는 커뮤니티 웹 서비스입니다. Next.js와 FastAPI로 프론트엔드와 백엔드를 함께 개발하고, 3D 의료 영상을 피드에서 바로 볼 수 있게 만들었습니다.</p>
+  <p class="chips"><code>Next.js</code> <code>FastAPI</code> <code>VTK</code></p>
+  <ul class="tb">
+    <li><span class="t">3D 뷰어 메모리 최적화</span><br>피드를 20~30개만 넘겨도 브라우저 메모리가 바닥나 멈추던 문제를 뷰어 재사용 방식으로 해결하여, 피드를 계속 넘겨도 안정적으로 동작하도록 개선</li>
+    <li><span class="t">추천 피드 설계</span><br>팔로우, 행동별 가중치, 시간 감쇠를 조합한 점수식으로 추천 피드를 설계하고, 해시태그와 키워드로 게시글 라벨링</li>
+  </ul>
+</div>
+
+<h3>디오비 스튜디오<span class="date">2021.07 ~ 2023.06</span></h3>
+<div class="proj">
+  <h4>가상인간 얼굴 생성과 편집</h4>
+  <p class="desc">StyleGAN으로 가상인간의 얼굴을 복원하고 편집하는 연구입니다. 얼굴 영역별 인코더 기법을 연구해 논문과 특허로 남기고, 이를 얼굴 편집 웹 서비스에 적용했습니다.</p>
+  <p class="chips"><code>PyTorch</code> <code>StyleGAN</code> <code>React</code> <code>Flask</code></p>
+  <ul class="tb">
+    <li><span class="t">StyleGAN 얼굴 복원 기법 연구</span><br>얼굴 영역별 인코더로 복원 품질을 높이는 GAN inversion 기법을 제안하여 논문 2편 게재 및 특허 등록</li>
+    <li><span class="t">연구 모델의 서비스 적용</span><br>연구한 영역별 인코더를 서비스에 적용하여, 칠한 부분만 바뀌고 나머지 얼굴은 그대로 유지되는 편집 기능을 웹 서비스로 구현</li>
+    <li><span class="t">GPU 자원 관리</span><br>학습용 H100 8장과 추론용 RTX 3090 10장을 운영하고, 권한 부여와 회수 방식으로 GPU 배정 관리</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>가상얼굴 제작 및 얼굴 합성 서비스<span class="date">2022.06 ~ 2022.12</span></h4>
+  <p class="desc">비개발자도 가상 얼굴을 만들고, 원하는 영상 속 인물의 얼굴을 바꿀 수 있는 웹 서비스입니다. 기존 프로젝트의 보완점을 찾아 합류한 뒤 기획 및 개발 전반에 기여했습니다.</p>
+  <p class="chips"><code>React</code> <code>TypeScript</code> <code>Canvas</code> <code>Django</code> <code>FastAPI</code></p>
+  <ul class="tb">
+    <li><span class="t">서비스 구조 재설계</span><br>유지보수와 사용성 문제가 쌓인 기존 프로젝트를 프론트엔드 컴포넌트 계층과 Django API 구조부터 다시 설계하여 재개발</li>
+    <li><span class="t">캔버스 기반 영상 얼굴 편집기 개발</span><br>영상에서 나눈 프레임을 플레이어처럼 넘겨 보며 얼굴 랜드마크를 직접 고칠 수 있는 편집기를 만들어, 비개발자도 합성 결과를 다듬을 수 있도록 개선</li>
+    <li><span class="t">얼굴 유사도 기반 인물 분류</span><br>영상 속 얼굴을 유사도로 묶어 인물별로 분류하여, 바꿀 인물만 골라 합성할 수 있도록 구현</li>
+    <li><span class="t">모델 추론 대기 구조 개선</span><br>오래 걸리는 모델 서버 작업의 결과를 반복 요청(polling)으로 확인하던 방식을 Server-Sent Events로 바꿔, 요청 부하를 줄이고 대기 중에도 진행 상황을 보여 주도록 개선</li>
+  </ul>
+</div>
+<div class="proj">
+  <h4>영상 검수 웹 도구</h4>
+  <ul class="tb">
+    <li><span class="t">협업형 영상 검수 도구 개발</span><br>여러 명이 같은 영상을 나눠 검수할 수 있는 웹 도구를 만들고, 이상 프레임을 먼저 보여 주어 검수 시간 약 <strong>50%</strong> 단축</li>
+  </ul>
+</div>
+
+<h3>논문 및 특허</h3>
+<ul class="papers">
+<li><a href="https://doi.org/10.1371/journal.pone.0295316">A Semantic Segment Encoder (SSE): Improving human face inversion quality through minimized learning space</a><br><span class="meta">PLOS ONE, 2023.12, 제2저자</span><ul><li>고해상도 얼굴을 StyleGAN 잠재 공간으로 옮길 때 복원 품질과 편집성이 서로 부딪치는 문제를 다룸</li><li>얼굴을 피부, 눈, 코, 입, 배경 5개 영역으로 나눠 영역마다 인코더를 따로 학습하고 마스크 안에서만 합성. 한 영역을 편집해도 다른 영역은 바뀌지 않음</li><li>CelebA-HQ 평가에서 pSp 대비 SSIM 0.47에서 0.54, ID 유사도 0.81에서 0.93, 마스크 경계 차이 약 절반으로 감소</li></ul></li>
+<li><a href="https://doi.org/10.1109/MITP.2023.3338026">StyleGAN-Based Advanced Semantic Segment Encoder for Generative AI</a><br><span class="meta">IEEE IT Professional 26(2), 2024, 제2저자</span><ul><li>SSE 후속 연구. 얼굴 각도 분석을 더해 60도 넘게 돌아간 비정면 얼굴까지 복원 대상을 넓힘</li></ul></li>
+<li><a href="https://patents.google.com/patent/KR102592890B1/ko">이미지 재구성을 위한 인공지능 학습 모델 학습 방법 및 장치</a><br><span class="meta">대한민국 특허 제10-2592890호, 2023.10 등록, 제1발명자</span><ul><li>얼굴을 영역별로 마스킹해 영역마다 잠재 코드를 학습하고, 복원한 영역만 원본에 합성해 손실을 계산하는 학습 방법</li></ul></li>
+</ul>
+
+</body>
+</html>
